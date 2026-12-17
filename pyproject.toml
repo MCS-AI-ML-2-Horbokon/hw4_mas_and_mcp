@@ -8,7 +8,6 @@ authors = [
 ]
 requires-python = ">=3.14"
 dependencies = [
-    "alphaxiv-py>=0.7.1",
     "fastmcp>=4.2.10",
     "langchain[mcp]>=1.7.0",
     "langchain-core>=1.9.5",
@@ -19,4 +18,16 @@ dependencies = [
     "langsmith>=0.16.12",
     "pydantic>=2.14.4",
     "langchain-mcp-adapters>=0.3.1",
+    "arxiv>=4.1.1",
+    "httpx>=0.29.0",
+    "crewai>=1.6.1",
+]
+
+[tool.pytest.ini_options]
+asyncio_default_fixture_loop_scope = "function"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
 ]

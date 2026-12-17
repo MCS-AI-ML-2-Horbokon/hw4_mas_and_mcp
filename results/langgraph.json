@@ -1,0 +1,10 @@
+{
+  "framework": "langgraph",
+  "model": "openai/gpt-6-luna",
+  "seconds": 40.654,
+  "tokens": {
+    "input_tokens": 156297,
+    "output_tokens": 2444,
+    "total_tokens": 158741
+  }
+}
